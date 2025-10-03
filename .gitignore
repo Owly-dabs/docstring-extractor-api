@@ -1,10 +1,7 @@
 __pycache__/
 .venv/
 output/
-check.py
-tree-sitter-python
 .vscode
 dist
-build.py
-BUILD.md
 pyinstaller.spec
+docstrings.json
