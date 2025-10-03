@@ -1,5 +1,5 @@
 from abc import ABC, abstractmethod
-from datamodels import Docstring
+from utils.datamodels import Docstring
 
 class BaseExtractor(ABC):
     @property

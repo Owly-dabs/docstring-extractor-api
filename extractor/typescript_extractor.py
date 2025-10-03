@@ -2,7 +2,7 @@ from tree_sitter_languages import get_parser
 from pathlib import Path
 from typing import List, Dict
 from .base import BaseExtractor
-from datamodels import Docstring, Symbol
+from utils.datamodels import Docstring, Symbol
 
 
 class TypeScriptExtractor(BaseExtractor):

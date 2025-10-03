@@ -9,9 +9,9 @@ from extractor.java_extractor import JavaExtractor
 from extractor.javascript_extractor import JavaScriptExtractor
 from extractor.typescript_extractor import TypeScriptExtractor
 
-from extractor_utils import collect_docstrings_in_project, collect_all_docstrings_in_project, save_docstrings_to_json
-from git_utils import clone_git_repo, cleanup_git_repo
-from logger import logger
+from utils.extractor_utils import collect_docstrings_in_project, collect_all_docstrings_in_project, save_docstrings_to_json
+from utils.git_utils import clone_git_repo, cleanup_git_repo
+from utils.logger import logger
 
 # Dictionary mapping language names to extractors
 EXTRACTORS = {

@@ -5,3 +5,4 @@ output/
 dist
 pyinstaller.spec
 docstrings.json
+api.py

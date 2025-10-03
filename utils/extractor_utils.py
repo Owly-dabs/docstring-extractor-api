@@ -1,9 +1,10 @@
 import json
 from pathlib import Path
 from typing import List, Dict, Union
+
 from extractor.base import BaseExtractor
-from logger import logger 
-from datamodels import Docstring, Symbol
+from utils.logger import logger 
+from utils.datamodels import Docstring, Symbol
 
 
 def collect_all_docstrings_in_project(

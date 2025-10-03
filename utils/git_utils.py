@@ -2,7 +2,8 @@ import subprocess
 import shutil
 from pathlib import Path
 from typing import Tuple
-from logger import logger
+
+from utils.logger import logger
 
 
 def clone_git_repo(repo_url: str, target_dir: str = "./repo", depth: int = 1) -> Tuple[bool, str]:
