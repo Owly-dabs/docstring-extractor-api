@@ -8,3 +8,6 @@ tree-sitter==0.21.0
     #   tree-sitter-languages
 tree-sitter-languages==1.10.2
     # via docstring-parser (pyproject.toml)
+
+fastapi==0.117.1
+uvicorn==0.37.0

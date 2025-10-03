@@ -6,7 +6,11 @@ from typing import Tuple
 from utils.logger import logger
 
 
-def clone_git_repo(repo_url: str, target_dir: str = "./repo", depth: int = 1) -> Tuple[bool, str]:
+def clone_git_repo(
+    repo_url: str,
+    target_dir: str = "./repo",
+    depth: int = 1
+    ) -> Tuple[bool, str]:
     """
     Clone a remote git repository to a local target directory.
 

@@ -10,7 +10,7 @@ from utils.datamodels import Docstring, Symbol
 def collect_all_docstrings_in_project(
     root_dir: Union[str, Path],
     extractors: List[BaseExtractor]
-) -> List[Docstring]:
+) -> List[Docstring] | None:
     """
     Walks through a project directory and extracts docstrings using all supported language extractors.
 
@@ -42,6 +42,7 @@ def collect_all_docstrings_in_project(
                     all_docs.append(doc)
             except Exception as e:
                 logger.warning(f"Failed to parse {file_path}: {e}")
+                return None
 
     logger.info(f"Collected {len(all_docs)} docstrings from {root_dir}")
     return all_docs
@@ -50,7 +51,7 @@ def collect_all_docstrings_in_project(
 def collect_docstrings_in_project(
     root_dir: Union[str, Path],
     extractor: BaseExtractor
-) -> List[Docstring]:
+) -> List[Docstring] | None:
     """
     Walks through a project directory and extracts docstrings using the provided extractor.
 
@@ -75,6 +76,7 @@ def collect_docstrings_in_project(
                     all_docs.append(doc)
             except Exception as e:
                 logger.warning(f"Failed to parse {file_path}: {e}")
+                return None
 
     logger.info(f"Collected {len(all_docs)} docstrings from {root_dir}")
     return all_docs
